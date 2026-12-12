@@ -1,5 +1,5 @@
 name = "go-mutants"
-summary = "Mutation testing for Go modules"
+summary = "Maintenance of go-mutants has ended, and its successor mjul is in development"
 install = """
 git clone https://github.com/P4suta/go-mutants.git
 cd go-mutants

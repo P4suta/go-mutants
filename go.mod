@@ -1,3 +1,4 @@
+// Deprecated: Maintenance has ended, and the successor github.com/P4suta/mjul is in development.
 module github.com/P4suta/go-mutants
 
 go 1.26.0

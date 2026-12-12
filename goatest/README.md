@@ -5,13 +5,13 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 # goatest
 
+Maintenance of the bundled goatest module has ended.
+Its successor, [mjul](https://github.com/P4suta/mjul), is in development.
+
 `goatest` is an audit-oriented assurance runner for Go 1.26 and newer. It
 connects native Go tests and fuzz targets with coverage routing, mutation
 testing, deterministic fuzz-seed execution, race checks, explicit integration
 resources, and reviewable repair candidates.
-
-The current release line is a pre-release alpha; `v1` is the first intended
-public contract and is defined directly, without a legacy compatibility layer.
 
 The goal is narrower than proving program correctness. `ASSURED` means that a
 recorded full-project scope completed its configured fault model without
