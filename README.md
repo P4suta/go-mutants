@@ -1,6 +1,6 @@
 # Go-mutants
 
-Mutation testing for Go modules.
+Maintenance of go-mutants has ended, and its successor mjul is in development.
 
 ## Installation
 
@@ -23,5 +23,6 @@ go-mutants run
 
 ## License
 
-Licensed under either of the [Apache License, Version 2.0](LICENSE-APACHE) or the [Massachusetts Institute of Technology (MIT) license](LICENSE-MIT), at your option.
-You license each contribution you submit under the same two licenses, without other terms, unless you state otherwise.
+Licensed under the [Apache License, Version 2.0](LICENSE-APACHE) or the [Massachusetts Institute of Technology (MIT) license](LICENSE-MIT), at your option.
+
+Contributions use both licenses unless you state other terms.
